@@ -1,6 +1,6 @@
 {
   "name": "any-website-to-wordpress",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Crawl, scrape, preview and migrate any website to WordPress",
   "main": "config.js",
   "type": "module",
